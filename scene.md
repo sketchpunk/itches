@@ -47,3 +47,10 @@
 - 3D Office Portfolio : https://x.com/DavidHckh/status/2055634527658131894?s=20
   - https://github.com/davidhckh/portfolio-2025
   - https://david-hckh.com/
+
+- Unreal Grid World : https://www.unrealengine.com/blog/game-animation-sample?lang=en-US
+
+- Driving, Grass and Seasons: https://github.com/Debabrata-Giri-2001/DriveScape
+  - https://x.com/debabrata__giri/status/2060933069578928171?s=20
+
+- Nice grid floor scenes in video : https://x.com/VFXApprentice/status/2083219761320579281?s=20

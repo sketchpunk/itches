@@ -7,8 +7,15 @@
 - https://github.com/JimmyCushnie/Noisy-Nodes/tree/master/NoiseShader/HLSL
 
 ### Tutorials
-- https://x.com/iced_coffee_dev/status/2061520875799670933
+- Catlikecoding
+  - Curled Noise With Warping: Lots of great examples
+    - https://catlikecoding.com/godot/procedural-gpu-patterns/10-curled-noise/
+  - Tiling Noise : https://catlikecoding.com/godot/procedural-gpu-patterns/09-tiling-noise/
+  - Value Noise: https://catlikecoding.com/godot/procedural-gpu-patterns/07-value-noise/
+    - derivatives : https://catlikecoding.com/godot/procedural-gpu-patterns/08-value-noise-derivatives/
+  - Fractal Wave : https://catlikecoding.com/godot/procedural-gpu-patterns/03-fractal-waves/
 
+- https://x.com/iced_coffee_dev/status/2061520875799670933
 hash( vec2 p ){
     vec2 M1  = vec2( 3.1251, 17.8737 );
     float M2 = 43758.545312l
@@ -118,6 +125,10 @@ vec2 p=ceil(FC.xy*.1);o+=step(fract(52.9829189*fract(.06711056*p.x+.00583715*p.y
 
 - How to use it : https://www.linkedin.com/pulse/curl-noise-explorations-illugen-nicholas-seavert-svjve/?trackingId=buqesvXxiL19iBy8H5BYeA%3D%3D
 
+- Amazing Effect using uit : https://x.com/_pwd_/status/2075535555849302235
+  - https://github.com/prinzipiell/tsl/tree/main/ember-flow
+  - https://dasprinzip.com/tinker/day40/
+
 ### Various Noise in TSL
 - https://threejsroadmap.com/blog/10-noise-functions-for-threejs-tsl-shaders
   - White, Value, Perlin, Simplex, Worley, FBM, Ridged, Wood/Marble, Curl, Domain Warping
@@ -141,3 +152,21 @@ vec2 p=ceil(FC.xy*.1);o+=step(fract(52.9829189*fract(.06711056*p.x+.00583715*p.y
 - Voronoi-diagram for optimal Gaussian Quantization (Lloyd-Max-GQ) : https://x.com/thomasahle/status/2049531010157629773
 
 - Rainbow Noise: https://x.com/delaigrodela/status/2061030569190822337?s=20
+
+- Noise fractal wave from hash : https://catlikecoding.com/godot/procedural-gpu-patterns/05-shader-library/
+  - https://x.com/catlikecoding/status/2086831069005832454
+
+- Fractal Jittered Voronoi Partitions boundaries : https://x.com/boris_brave/status/2093830823090807107
+  - https://x.com/boris_brave/status/2093743685745660414
+  - https://www.shadertoy.com/view/sfKSDw
+  - https://www.boristhebrave.com/2026/08/29/fractal-jittered-voronoi-partitions/
+
+- Animating Octaves For VFX : https://catlikecoding.com/godot/procedural-gpu-patterns/06-animating-octaves/
+
+- Value Noise : https://catlikecoding.com/godot/procedural-gpu-patterns/07-value-noise/
+  - https://catlikecoding.com/godot/procedural-gpu-patterns/08-value-noise-derivatives/
+
+- Tiling Noise : https://catlikecoding.com/godot/procedural-gpu-patterns/09-tiling-noise/
+
+- Umon Noise : https://x.com/IY0YI/status/2121603437481844965
+  - https://www.shadertoy.com/view/scXyDN

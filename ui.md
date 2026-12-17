@@ -107,6 +107,9 @@
 - Awesome https://x.com/alicalimli_dev/status/2060239967390220664?s=20
   - Limit text to X lines in a resizing div & end with ellipse
 
+- Checkbox cut into Cornder border : https://x.com/diegohaz/status/2130820943236730979
+- Tab Corner Curves : https://x.com/diegohaz/status/2129685221671113043
+
 ### MISC
 - Godot Dark : https://x.com/passivestar_/status/1984001654375768320
 - Node Canvas : https://github.com/dashrobotco/robot-components
@@ -141,3 +144,14 @@
 - Data Charts FONT, Really Awesome : https://x.com/sebastienlorber/status/2051236045933396137
   - https://fonts.google.com/specimen/Datatype?preview.script=Latn
   - https://franktisellano.github.io/datatype/
+
+- Pivot Gizmo for threejs : https://github.com/bbdaii/three-pivot-controls/tree/main
+
+- Stamina health bar: https://x.com/I_AmShalashaska/status/2091631587951526178
+
+- Nice looking dev site : https://reflectdb.dev/
+
+- Transform Gizmo : https://x.com/JulianGarnier/status/2123451231393706494
+
+- Procedural Level Tools : https://tsitski.com/probuilder-tools
+  - https://x.com/tsitskidev/status/2126345899043631521

@@ -17,6 +17,7 @@
   - https://crashcat.dev/examples/#example-shapes
 - https://github.com/galacean/engine/tree/main/packages/physics-lite/src
 - https://github.com/erincatto/box3d/
+- https://github.com/JakeJacobi14/physics-engine
 
 ### Create soft-body #physics like in JellyCar
 - https://x.com/walaber/status/1825573012520968334
@@ -57,3 +58,6 @@
 - RC Car Controller ( Uses Cannon ) : https://github.com/icurtis1/raycast-vehicle
 
 - Zonia like Example ( AI ) : https://github.com/mrdoob/toys
+
+- 2D Char physics, GTA Prototype, AWESOME : https://patkerr.co.uk/2d-vehicles/
+  - https://patkerr.co.uk/motion-lab/

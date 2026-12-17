@@ -14,6 +14,9 @@
 - LOTS OF SHADERS : https://godotshaders.com/shader
 - HEX Tiling : https://godotshaders.com/shader/stochastic-hex-tiling-mikkelsens-adaptation/
 - https://tsl-docs.vercel.app/
+- https://blog.maximeheckel.com/posts/shading-motion/
+- https://www.makingsoftware.com/chapters/shaders
+- 10 levels of shader math : https://fragcoord.xyz/t/tf1bv2g5
 
 ### XOR
 - https://mini.gmshaders.com/p/turbulence
@@ -40,6 +43,13 @@
 - Blocky turbulence: https://x.com/XorDev/status/1975230424982183956
 - Easy radial noise with normalized coordinates: snoise2D(normalize(p) * SCALE)
 
+### MrDoob
+- https://github.com/mrdoob/codevember-2026
+  - Melting Mesh : https://x.com/mrdoob/status/2117878668123095041
+    - https://mrdoob.github.io/codevember-2026/03/
+  - Shatter : https://mrdoob.github.io/codevember-2026/02/
+  - Ribbon Goo? : https://mrdoob.github.io/codevember-2026/01/
+
 ### Collections 
 - https://sketches.isaacmason.com/sketch/intro
 - https://github.com/brunosimon/three.js-tsl-sandbox
@@ -49,6 +59,11 @@
 - https://shadergpt.14islands.com/explore
 - https://www.xordev.com/arsenal
 - https://threejsresources.com/tool/cosmic-texture-browser
+- https://github.com/gdquest-demos/godot-shaders
+  - Stylized Fire, Waterfall, Interactive snow, Advanced toon shader, 2D clouds, etc
+
+- Metals, Effects, Lots : https://x.com/gokayfem/status/2127395506829643923
+  - https://github.com/gokayfem/glsl-studies
 
 ### Crazy Curvey Grid - Escher grid visualizer
 - https://x.com/unconed/status/1833618881799131352
@@ -255,3 +270,13 @@
  - Amazing Parallax Mapping Effect to raise Tiles / Iterative parallax mapping
    - https://www.reddit.com/r/godot/comments/1u9sbwv/parallax_mapping_rules/
    - https://godotshaders.com/shader/iterative-parallax-mapping/
+
+ - make things appear on top of other things within a range : https://gist.github.com/HungryProton/5197939470fbd1ff8d9980596f845b74
+
+ - Lava Terrain Shader : https://vgpu.sh/examples/three-tsl  ( WGSL in THREE.js )
+
+ - Spite Codevember 2026 : https://spite.github.io/codevember-2026/
+   - Fold, Shatter, Melt, Tangle, Moss, Tesseract, Rust, Feather, Spore ( great scene ),
+   - Holographic 3D Card : https://spite.github.io/codevember-2026/15/
+     - https://spite.github.io/codevember-2026/15/explainer.html
+     - https://github.com/spite/codevember-2026/tree/main/15

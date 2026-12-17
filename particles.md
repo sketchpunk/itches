@@ -86,6 +86,10 @@ https://x.com/jcponcemath/status/1818884235199234453
 ### Various Attractors
 - https://blog.shashanktomar.com/posts/strange-attractors
 
+- https://x.com/AcarcaneCG/status/2089632145782481215
+  - https://note.com/acarcane/n/n7cf00f3932d5
+  - https://www.youtube.com/watch?v=bpyilKAY2fM
+
 ### Shapes
 - https://x.com/razoic/status/1959159224191131972
   - https://helixprojectai-code.github.io/star-dissolve-demo/?v=ga1
@@ -158,3 +162,16 @@ https://x.com/jcponcemath/status/1818884235199234453
   - https://github.com/yufengjie97/link-net/
 
 - Animating on various shapes & Patterns, swoppable : https://codepen.io/VoXelo/full/azpyLae
+
+- Nice nebula / star field : https://x.com/BreewwwGit/status/2075537576564543913
+  - https://github.com/magwo/fullofstars
+
+- Particle System : https://github.com/Alchemist0823/three.quarks
+
+- Scatter away : https://x.com/rishabhjoshii/status/2091151662559985738
+  - https://rishabdesigns.github.io/shoal/
+  - https://github.com/rishabdesigns/shoal
+
+- Fluid Particles : https://x.com/matsuoka_601/status/2091032503343857841
+  - https://particles4all.netlify.app/
+  - https://github.com/matsuoka-601/Particles4All

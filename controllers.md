@@ -63,3 +63,13 @@
 - Combat Example : https://x.com/unity3dvfx/status/2073703781410250936
 
 - Fabled AI Combat Game : https://github.com/ericrius1/FabledRevolutions
+
+- Roller Ball Unreal : https://x.com/CobraCodeDev/status/2099468210492018774
+  - https://github.com/CobraCodeDev/TP_RollingBP
+
+- Ledge Grabbing / Climbing
+  - https://80.lv/articles/advanced-ledge-grab-system-for-unity-with-full-ik-animation-support
+  - https://80.lv/articles/advanced-ledge-detection-traversal-system-for-unity
+  - https://www.youtube.com/watch?v=GiQA6eqfmZY
+
+- Godot Controller Project : https://naurk.itch.io/gam-project

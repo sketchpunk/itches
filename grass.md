@@ -7,7 +7,7 @@
 - https://x.com/AadarshGupta80/status/1825556261808841009
 - https://www.youtube.com/watch?si=CagDEsD383D-B1Ex&v=Ibe1JBF5i5Y&feature=youtu.be
 
-- https://x.com/TAbrodi/status/2045178621451747446
+- inc volumetric clouds, https://x.com/TAbrodi/status/2045178621451747446
   - https://github.com/tigerabrodi/grass-webgpu/ 
 
 ### Very Nice Grass
@@ -27,7 +27,7 @@
 - https://x.com/Hirourk/status/1793764281739297100
 - https://x.com/seb_degraff/status/1809607272609538270
 
-### Very Nice Anime Grass
+### Very Nice Anime Grass $$$
 - https://x.com/trungduyng/status/1857002561498136702
 - https://www.youtube.com/watch?v=M4kMri55rdE
 - https://trungduyng.gumroad.com/l/animegrassblender
@@ -42,10 +42,14 @@
 - https://github.com/AT010303/Anime-Style-grass
 - https://anime-style-grass.vercel.app/
 
+- https://jarl-game.com/blog/2d-gpu-grass-rendering/
+
 ### Grass tutorial
-- https://tympanus.net/codrops/2025/02/04/how-to-make-the-fluffiest-grass-with-three-js/
+- Threejs tutorial $$$ : https://tympanus.net/codrops/2025/02/04/how-to-make-the-fluffiest-grass-with-three-js/
 
 - https://x.com/VFX_Therapy/status/1960618303514402846
+
+- Colorful Blender One : https://www.youtube.com/watch?v=6hyztL8btlY
 
 ### Moss
 - https://x.com/Foyezes/status/1904614008134787191
@@ -61,7 +65,7 @@
   - https://github.com/mesqme/infinite-terrain
 
 ### MISC
-- colors : https://x.com/yutorikoubo/status/1992715028584354159
+- colors $$$ : https://x.com/yutorikoubo/status/1992715028584354159
 - https://aleksandargjoreski.dev/blog/growing-my-grass-shader/
   - https://x.com/aleksgjoreski/status/2005917019464687684
 
@@ -71,7 +75,13 @@
   - https://elemental-serenity.vercel.app/
 
 ### Styles
-- Gimbly : https://x.com/takabedesu/status/2034999056179896446
+- Ghibli : https://x.com/takabedesu/status/2034999056179896446
+- Decent, love the spreading of it : https://medium.com/antaeus-ar/making-grass-with-triangles-in-glsl-using-three-js-e106771a71ff
+  - https://github.com/fromtheghost/ghibli-grass
+- Nice one with Flowers : https://www.youtube.com/watch?v=3F5qaLC8TRY
+
+### Models
+- Nice grass & flowers $$$: https://cizzy7.itch.io/studio-ghibli-inspired-asset-pack/devlog/519325/grass-flowers-also-my-first-experience-touching-grass
 
 ### Misc
 - Nice GPU Driven Grass : https://x.com/mingjyunhung/status/2003470501273092461
@@ -80,33 +90,34 @@
 
 - Tree Gen : https://github.com/dgreenheck/ez-tree
 
-- Fluffy Stylized Grass : https://x.com/3DxDEV7/status/2015167060284772408
+- Fluffy Stylized Grass $$$ : https://x.com/3DxDEV7/status/2015167060284772408
   - https://reipart.gumroad.com/l/stylizedGrass?layout=profile
+  - https://x.com/Reipart_/status/1854502293879841129
 
-- Grass Patterns
+- Grass Patterns $$$
   - https://x.com/artem_sini39436/status/2016657404503417062
 
-- Grass & trees & wind : https://x.com/mesqme/status/2017765632809329049
+- Grass & trees & wind $$$ : https://x.com/mesqme/status/2017765632809329049
   - https://x.com/mesqme/status/2020672277055197234
   - https://github.com/mesqme/infinite-terrain
   - https://mesq.me/infinite-terrain/
 
 - Optimize Tree Renders : https://x.com/iced_coffee_dev/status/2018733229818380315
 - Tree Gen : https://github.com/dgreenheck/ez-tree
-- Procedural : https://penev.tech/labs/grass
-- Anime Grass : https://www.youtube.com/watch?v=F7_btP0Vhzo
-- Pixel Grass : https://www.youtube.com/watch?v=OxsuWDtjuGw
+- Procedural $$$ : https://penev.tech/labs/grass
+- Anime Grass $$$ : https://www.youtube.com/watch?v=F7_btP0Vhzo
+- Pixel Grass  $$$: https://www.youtube.com/watch?v=OxsuWDtjuGw
   - https://github.com/DylearnDev/Dylearn-3D-Pixel-Art-Grass-Demo
   - https://godotshaders.com/shader/flexible-toon-shader-godot-4/
 
-- Procedural Grass Sphere : https://x.com/gioda123456/status/2026390884065959983
+- Procedural Grass Sphere / Vines : https://x.com/gioda123456/status/2026390884065959983
   - https://codepen.io/Gioda34/pen/pvEoogL
   - https://x.com/gioda123456/status/2027236836381176099
   - https://github.com/M31i55a/tree-growth-simulation
 
 - Realistic Grass : https://www.youtube.com/watch?v=In_iLpJlZP8
 
-- Nice Animeish : https://0x7444ff-grass-sk027.vercel.app/
+- Nice Animeish $$$ : https://0x7444ff-grass-sk027.vercel.app/
   - https://github.com/SahilK-027/0x7444ff/tree/main/grass
 
 - Grass + wind : https://omma.build/8pu8yc6fm0d
@@ -118,11 +129,11 @@
 
 - Gree Gen using i Systems : https://github.com/tigerabrodi/tree-fun-experiment
 
-- Anime Grass using Cards : https://www.youtube.com/watch?v=Uh-kkZBQEO0
+- Anime Grass using Cards  $$$ : https://www.youtube.com/watch?v=Uh-kkZBQEO0
 
 - Dynamic Grass : https://github.com/AbelSanzDev/grass
 
-- Grass Colors, inc fall : https://x.com/starbi_dev/status/2053770343706136846
+- Grass Colors, inc fall $$$ : https://x.com/starbi_dev/status/2053770343706136846
 
 - Anime Style : https://x.com/vtuberkaibou/status/2057620995855569331?s=20
   - https://www.youtube.com/watch?v=3F5qaLC8TRY&feature=youtu.be
@@ -130,7 +141,7 @@
 - Bezier Deform Grass : https://x.com/OtanoStudio/status/2059808640274493672
   - https://github.com/OtanoStudio/R3F-KitchenSink-Framwork
 
-- Crop Cirles & BEAUTIFUL SKYBOX - https://github.com/p0ny0-89/cropfall/
+- Crop Cirles & BEAUTIFUL SKYBOX $$$ - https://github.com/p0ny0-89/cropfall/
   - https://p0ny0-89.github.io/cropfall/
   - https://www.reddit.com/r/threejs/comments/1ty4jpg/first_threejs_claudeassisted_experiment/
 
@@ -138,3 +149,19 @@
 
 - Grass, Wind, Trees : https://stylized-scene.vercel.app/
   - https://github.com/dedekpo/stylized-scene
+
+- Procedural Trees and Ivy vines : https://x.com/chirovisuals/status/2075219765031805380
+  - https://github.com/achrefelouafi/VegetationGeneratorThreeJS
+
+- Grass & Wind $$$ : https://alvarosabu.dev/blog/creating-a-grass-field-with-tsl/
+  - https://alvarosabu.dev/blog/animating-grass-with-wind-in-tsl/ 
+
+- Optimize Grass & Wind : http://aleksandargjoreski.dev/blog/trimming-my-grass-shader/
+
+- WebGPU : https://github.com/siliconjungle/inkwell-webgpu-grass
+
+- Burning Grass : https://x.com/Bk23544/status/2122646385514181113
+
+- WeedsJS : https://x.com/maxliebscher/status/2132648595392495824
+  - https://github.com/maxliebscher/weedsjs
+  - Creates lots of flowers, leaves, plants, fruits, etc

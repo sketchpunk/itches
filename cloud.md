@@ -1,5 +1,13 @@
 # Cloud Rendering
 
+### VDB
+- https://x.com/jorenkandel/status/2105685079196614883
+  - https://www.thepixellab.net/vdb-clouds-pack-17-formations
+
+- AWESOME Lit Clouds with Lightening : https://x.com/akella/status/2126441710268084325
+  - https://akella.github.io/codevember-2026/21/
+  - https://github.com/akella/codevember-2026/tree/main/21-bolt
+
 ### Volumetric Clouds
 - https://x.com/CantBeFaraz/status/1820546109007106217
 
@@ -87,3 +95,23 @@
 - Amazing Stormy Clouds : https://x.com/RealtimeVFXMike/status/2072025724429410779
   - https://github.com/BoundingBoxSoftware/DarkAndStormyBuiltIn
   - https://github.com/BoundingBoxSoftware/DarkAndStormyURP
+
+- Realistic : https://x.com/liyong2077/status/2089344639400595673
+  - https://clouds.ceo-online.app/?path=/story/clouds-clouds--basic
+  - https://github.com/ly05010419/three-geospatial
+
+- Stylized Clouds in Blender, Shader nodes simple : https://x.com/linkedwinters_/status/2100026291374223478
+  - https://x.com/linkedwinters_/status/2099815119794372978
+
+- Nice clouds and Grass  : https://x.com/SamGCoder/status/2101952974306292021
+  - https://github.com/SamG-Coder/RealGrass
+  - https://samg-coder.github.io/RealGrass/
+
+- Volumetric Radiance Cascades : https://x.com/CodyBennett/status/2104917223466828000
+
+- Clouds Ray cast as fractal : https://x.com/cotterzz/status/2113530860372713685
+  - shadertoy.com/view/NXKSzR
+
+- VDB Cloud Shapes : https://x.com/thefrontendcat/status/2117932732147998752
+  - https://mjurczyk.github.io/openvdb/
+  - https://github.com/mjurczyk/openvdb/

@@ -110,3 +110,9 @@
 
 - draco compression ported to JS lib : https://mrdoob.github.io/draco.js/
   - https://github.com/mrdoob/draco.js
+
+- Syntax Highlighting : https://github.com/leandrocp/lumis
+
+- Great Mesh Dynamic Scaling : https://x.com/DX_Nacca/status/2082921697569591603
+
+- Monospace Font : https://monaspace.githubnext.com/

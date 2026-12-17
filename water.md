@@ -1,5 +1,9 @@
 # Water Rendering
 
+### Open Source
+- Great looking water, has all the features : https://x.com/Ian_cadle/status/2115489006083596524
+  - https://github.com/Humpalumps/Ultra-Water
+
 ### Normal Textures
 - https://x.com/obakasahara/status/1999368690031382699
 
@@ -30,6 +34,17 @@
   - https://github.com/reed-soul/SeedOcean
   - Has a water example that looks more like snow terrain
   - Has Underwater example too
+
+- https://github.com/owenyuwono/poseidon
+  -  https://x.com/owenyuwono/status/2087813358867394971
+
+- https://github.com/squall01337/abyssal-ocean
+
+- https://github.com/Token-Gremlin/natural-disasters
+  - https://x.com/TokenGremlin/status/2093462768271716749 
+  - Multi-cascade FFT waves, volumetric clouds, hurricanes and tsunamis
+
+- https://vgpu.sh/examples/fft-ocean-surface
 
 ### Cube Water - Awesome looking
 - https://www.youtube.com/watch?v=sxWJqMJdL04
@@ -152,3 +167,96 @@ y = sin( posx * freqX + uTime * uWaveSpeed ) * sin( posz * freqY + uTime * uWave
 - https://github.com/selimanac/defold-stylized-water-shader
 
 - Water Island : https://github.com/valeriangalliat/threejs-environment-water-and-sky
+
+- Water Fall : https://github.com/Debabrata-Giri-2001/low-poly-waterfall
+
+- Ocean & Underwater : https://x.com/chirovisuals/status/2080314576122388677
+  - https://github.com/achrefelouafi/WaterThreeJS
+
+- Decent ocean, View Source : https://hardroad.xyz/demos/ocean-foam-shader-webgpu.html
+
+- Sim every water drop : https://www.youtube.com/watch?v=n_I9XzgRqXI
+
+- Stylized Water : https://x.com/JungleSilicon/status/2087087232842932457
+  - https://github.com/siliconjungle/inkwell-webgpu-water
+
+  - https://x.com/norio/status/2088944317029384618
+    - https://github.com/norio/three-stylized-water
+
+- Lovely water with shore line : https://x.com/tompng/status/2088620502185349125
+  - https://github.com/tompng/gpuocean
+
+- https://github.com/VictorZakharov/beautiful-water
+
+- Toon / Stylized Water fall : https://halisavakis.com/my-take-on-shaders-unlit-waterfall-part-1/
+  - https://80.lv/articles/creating-a-stylized-waterfall-in-unity-part-1
+  - https://www.cyanilux.com/tutorials/waterfall-shader-breakdown/
+  - https://www.instagram.com/reel/DbohPV2Pgdx/
+  - $$$ https://www.blendernation.com/2024/05/25/master-stylized-animated-water-in-3d-with-free-download/
+
+-  Gerstner Waves with foam : https://80.lv/articles/godot-tutorial-create-realistic-water-with-dynamic-foam
+  - https://www.youtube.com/watch?v=U-7qZZ9shO8
+  -  Jacobian Foam https://www.youtube.com/watch?v=B0T7UxjsLxU&t=3s
+
+- Great Ocean with storms : https://x.com/emollick/status/2095673885605630429
+  - https://github.com/emollick/abyssal-living-deep
+
+- Tropical Island & Water : https://x.com/techartist_/status/2098102174001865199
+  - https://github.com/iamtechartist/ocean-simulation
+
+- Water, Waves, Sky, Lighting : https://x.com/chirovisuals/status/2080314576122388677
+  - https://github.com/achrefelouafi/WaterThreeJS
+
+- Big Water Waves : https://github.com/achrefelouafi/WaterThreeJS
+  - https://github.com/emilje/godot-water-shader
+  - https://www.reddit.com/r/godot/comments/1whvu26/some_progress_on_refraction_and_depth_fading/
+
+- Nice Water & Sky : https://x.com/mark_lundin/status/2099775344374952296
+  - https://github.com/marklundin/water
+  - https://marklundin.github.io/water/demo/sky.html
+  - https://github.com/marklundin/water/blob/main/demo/sky-main.js
+
+- Crashing Waves : https://x.com/cryptomanavan/status/2101702755446395116
+  - https://github.com/cryptomanavan/ShoreBreak
+  - https://shorebreak-living-coast.netlify.app/ 
+
+- coastal, shallow-water solver, breaking swells, whitewater, wet sand and shoreline
+  - https://x.com/techartist_/status/2101379676430385384
+  - https://github.com/iamtechartist/coastal-simulation
+  - Coastal with Cuda Web Shader : https://x.com/SamGCoder/status/2101450368723091549
+    -  https://github.com/SamG-Coder/coastal-simulation-cuda-webshader
+
+- neon Water : https://x.com/sabosugi/status/2100917647697408495
+  - https://codepen.io/editor/sabosugi/pen/01a0b45c-d23c-702d-99dc-54a35c1d0aac?file=%2Findex.html%3A11981%3A11964&orientation=right&panel=files&show=split
+
+- Trailing intersection foam from object, tutorial, WATER LOOKS GREAT : http://youtube.com/watch?v=zhjKlcTytjs
+  - https://github.com/emilje/godot-water-shader
+
+- Caustic Volume Sandbox, Water fish tank : https://scottiefox.github.io/caustic-volume/
+  - https://github.com/ScottieFox/caustic-volume
+
+- Rivers, Waterfall and Whirl pool : https://anisb.github.io/2026/09/26/currents-in-hdrps-water-system/
+
+- Ocean : https://x.com/SamGCoder/status/2104904876199465113
+  - samg-coder.github.io/clearwater/
+  - https://github.com/SamG-Coder/clearwater
+  - https://x.com/SamGCoder/status/2104025998090244129
+  - https://samg-coder.github.io/clearwater/pool/
+
+- Shallow, Nice Looking Water : https://x.com/NoxelWork/status/2106403066547495119
+  - https://github.com/noxellab/nagi-ocean-sim
+
+- Boat interactions on water, toony splashes : https://x.com/prasenx/status/2107451914954911838
+  - https://starknightt.github.io/bay-ride/
+  - https://github.com/StarKnightt/bay-ride
+
+- Nicely rendered water : https://x.com/SamGCoder/status/2107089845357293871
+  - https://github.com/SamG-Coder/dynamic-gaussian
+  - https://samg-coder.github.io/dynamic-gaussian/
+
+- WebGPU Water & Clouds : https://x.com/jurlycat/status/2111306207239557288
+  - https://github.com/Noniv/web-ocean
+
+- Water Fall Breakdown : https://jettelly.com/blog/making-a-waterfall-shader-from-noise-in-godot
+
+- Underwater : https://github.com/starknightt/coral-reef/

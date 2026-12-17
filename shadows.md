@@ -26,3 +26,5 @@
 
 - https://lo-th.github.io/root/shadow/
   - https://github.com/lo-th/root/tree/gh-pages/shadow
+
+- Custom SRP 7.3 Raster Shadow Passes : https://catlikecoding.com/unity/custom-srp/7-3/

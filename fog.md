@@ -46,3 +46,8 @@ float ComputeVolumetricFog( in float3 worldPos, in float3 cameraToWorldPos) {
  - https://pastebin.com/sy37MVqU
 
 - Analytic Fog : https://matejlou.blog/2025/02/11/analytic-fog-rendering-with-volumetric-primitives/
+
+- Cheap Ground Fog : https://80.lv/articles/free-ocarina-of-time-remake-style-ground-fog-in-godot
+  - https://oddpotatodev.itch.io/godot-cheap-ground-fog
+
+- Lots of Details & Ideas about Fog : https://x.com/signalspikedev/status/2133169085496299660

@@ -21,6 +21,7 @@
 
 ### Lego Greebles Normal Texture
 - https://x.com/PolygonCherub/status/1743862782137655538
+- https://x.com/PolygonCherub/status/1710844116693610641
 
 ### Frost
 - https://x.com/roughdraftst/status/2009629194817241210

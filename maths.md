@@ -2,9 +2,11 @@
 
 ### Collections of math examples
 - https://www.geogebra.org/u/daniel+mentrard
+- Lots of Shader Math Learning : https://fragcoord.xyz/t/tf1bv2g5
 
 ### Math as Code
 - https://github.com/Experience-Monks/math-as-code
+- Dot Product Uses : https://x.com/iced_coffee_dev/status/2085735701925048632
 
 ### Inigo Quilez
 - https://x.com/iquilezles/status/1815189030826602876 useful functions

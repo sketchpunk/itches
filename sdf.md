@@ -7,6 +7,16 @@
 
 - https://tigerabrodi.blog/ray-marching-from-the-ground-up
 - https://tigerabrodi.blog/signed-distance-functions-sdfs-and-why-they-are-cool?x-host=tigerabrodi.blog
+- https://www.gdcvault.com/play/1025030/Advanced-Graphics-Techniques-Tutorial-GPU
+
+- Lots of code https://fragcoord.xyz/t/sdf-basics
+  - https://fragcoord.xyz/t/glow
+  - Cool spirals & Shapes : https://fragcoord.xyz/t/polar-coordinates
+  - https://fragcoord.xyz/t/domain-warp
+  - https://fragcoord.xyz/t/color-palettes
+  - https://fragcoord.xyz/t/noise
+  - https://fragcoord.xyz/t/plasma
+  - https://fragcoord.xyz/t/ray-marching
 
 ### SDF-RVD 
 - https://x.com/Luckyballa/status/1828064041723482354
@@ -70,3 +80,8 @@
   - https://x.com/thespite/status/2019197560368558093
   - https://spite.github.io/genuary-2026/7/
   - https://github.com/spite/genuary-2026/blob/main/7/main.js
+
+- Speculative Marching : https://x.com/zozuar/status/2080251166475026454
+  - https://gist.github.com/yonatan/66eb47dcac814acb9f2ec5202fcb22ff
+
+- Nice light / star pattern : https://x.com/letsmakefx/status/2087594357117358243

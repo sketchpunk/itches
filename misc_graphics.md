@@ -3,6 +3,7 @@
 ### Resources / Examples
 - https://threejsresources.com/
 - https://farazzshaikh.com/demos
+- Webcam Puppet : https://github.com/edualvarado/gnm-webcam-puppet
 
 ### Deformation with Polar Coordinates on Plane, curvilinear coords:
 - https://x.com/TheMirzaBeig/status/1828047194986848344
@@ -45,6 +46,10 @@
 
 ### Log Depth Buff
 - https://x.com/vladkrutenyuk/status/1986508584121684397
+
+### Reverse Z Depth ( Much improved Depth percision of far & near plane )
+- Maths : https://gist.github.com/Reedbeta/ae437a9acb5dc137eabf
+- https://developer.nvidia.com/blog/visualizing-depth-precision
 
 ### Bruno's Folio
 - https://x.com/bruno_simon/status/1998734987126882395
@@ -93,3 +98,23 @@
 
 - Fast union of geographic circles: https://github.com/mourner/circle-union/
 - fast algorithm for finding the pole of inaccessibility of a polygon : https://github.com/mapbox/polylabel
+
+- AI Gen Tool for Google GNM : https://threejs-gnm.vercel.app/
+  - https://github.com/ademola-lou/ThreejsGNM
+  - https://x.com/Ademola_4life/status/2077444365153173574
+
+- Open source modeling tool : https://x.com/jourverse/status/2084653529294414118
+  - https://github.com/sengchor/kokraf
+
+- Culling Techniques : https://krupitskas.com/posts/modern_culling_techniques/
+
+- Super Shapes : https://x.com/cotterzz/status/2089493772463690193
+  - https://github.com/Cotterzz/threegeometry
+  - https://cotterzz.github.io/threegeometry/
+
+- Asserts in Shaders : https://ben3d.ca/blog/fine-grained-shader-validation-in-threejs
+
+- Nanite Style Rasterizer : https://github.com/mrdoob/three.js/pull/33605
+
+- Screenspace Derivatives : https://x.com/ahmadierfan999/status/2108561623296422291
+  - https://youtu.be/0G51uoZpU-U?si=6GiGdSV38y1t0D3p

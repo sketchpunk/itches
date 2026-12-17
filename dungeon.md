@@ -15,6 +15,10 @@
 ### 2D Layout
 - https://github.com/OndrejNepozitek/Edgar-DotNet
 
+### A*
+- Differential heuristics : https://x.com/redblobgames/status/2086158378154545597
+  - https://x.com/redblobgames/status/2086158378154545597
+
 ### Misc
 - AI Example, REALLY GOOD
   - https://x.com/majidmanzarpour/status/2073742439211225234

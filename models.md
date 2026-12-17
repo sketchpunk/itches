@@ -13,16 +13,19 @@
 - https://tinytreats.itch.io/
 - https://kaylousberg.itch.io/
 - https://quaternius.itch.io/stylized-nature-megakit
+- https://assethunts.itch.io/
+  - https://assethunts.itch.io/gobots 
 - Base Meshes 4 Blender - https://x.com/cgboost/status/1823627077628711034
 - Official MMD of Zenless - https://x.com/80Level/status/1809180425149137216
 - Genshin offical https://genshin.hoyoverse.com/ja/news/detail/104561
- - https://www.hoyolab.com/article/627614
+  - https://www.hoyolab.com/article/627614
 - https://kenney.nl/assets/brick-kit
 - https://kenney.nl/assets/train-kit Tracks can be used in spines
 - https://cgcookie.com/downloads/red-nelb-rig-blender-2-8x
 - https://cgcookie.com/downloads/robot-rig-blender-2-80
 - https://cgcookie.com/downloads/baker-rig
 - https://kenney.nl/assets/pirate-kit
+- https://assethunts.itch.io/
 - https://freestylized.com/ ( Has great stylized Skyboxes & Textures )
 - https://agora.community/assets
 - Storm : https://rianbrand.gumroad.com/l/vfdej
@@ -48,6 +51,10 @@
 - https://www.bilibili.com/blackboard/era/xLtFlswKaVrde674.html
 - https://www.bilibili.com/blackboard/activity-vl9IMaaeyZ.html
 - Vis FX : https://www.actionvfx.com/collections/explosions/category?query_id=db2807cfb5fc8b0eab1c59c758836250
+- Disney Cloud VDB : https://disneyanimation.com/resources/clouds/
+
+- Cyberpunk 2077 Appartment : https://open3dlab.com/project/a6a4a559-55af-4f69-a9ec-023a87f1e058/
+- Free Asset : https://app.usecrayon.ai/assetlibrary
 
 - Breath Of the Wild : https://models.spriters-resource.com/wii_u/thelegendofzeldabreathofthewild/
 
@@ -62,12 +69,20 @@
 - NTE : https://x.com/ymt3d/status/2051210697577816394
 - Invicible : https://drive.google.com/drive/folders/1xh9GSbdgM3cKXAF1-dX8wQub8NXc4MOU
 - ZZZ, Honkai, NTE, etc : https://drive.google.com/drive/folders/1QV6ZlpRSoPg-FOPAcxM0-iGC2DmWylx7
-https://www.aplaybox.com/model/model
+
+- ZZZ : https://hjtstudio.com/ef
+- https://www.aplaybox.com/model/model
+
+- Parametric Island Generator & Assets : https://x.com/BeyondTheBoxCN/status/2132370001344561422
+  - https://3d-asset.com/packs/pirate-cove/
 
 ### Animations
 - https://quaternius.itch.io/universal-animation-library
 - https://www.unrealengine.com/en-US/blog/game-animation-sample
 - https://github.com/StudioGalt/Sign-Language-Mocap-Archive
+- https://assetstore.unity.com/packages/3d/animations/lucy-238874#content
+- https://assetstore.unity.com/packages/3d/animations/kawaii-animations-100-277585
+- https://assetstore.unity.com/packages/3d/animations/kawaii-animations-cool-action-323032
 
 ### Mark Lambert's Lighting Setup
 - https://ko-fi.com/s/f51fe0576c
@@ -112,6 +127,22 @@ https://www.aplaybox.com/model/model
 - https://animprops.com/product/hero-toon-rig-blender/
 - https://animprops.com/product/godzilla-maya-rig/
 - https://animprops.com/product/popeye-maya-rig/
+
+### https://open3dlab.com/
+- Ratchet : Glitch Spider Bot - https://open3dlab.com/project/73a5f1d2-8d2e-4fc7-86a4-1d8c40776774/
+- Ratchet : Dr Def - https://open3dlab.com/project/8dc779e6-db00-48d2-b234-0aabb3e0c825/
+    - https://open3dlab.com/project/319dece8-9ab9-4841-b8e5-16a69c9a85bb/
+    - https://open3dlab.com/project/ed202305-e7f6-44d5-baa6-64a2f8e97a72/
+- Ratchet : Hover bike - https://open3dlab.com/project/0607a2e9-afcd-426c-a6c6-d71bb4de331f/
+- Ratchet : All Char - https://open3dlab.com/project/45c0ac8e-4b29-4106-9ac7-ac05d33ab9b6/
+- ZZZ : Belle - https://open3dlab.com/project/07205812-6a39-4c31-96a3-fe77371e1803/
+- ZZZ : Jane Doe - https://open3dlab.com/project/0f37bedd-04b8-4c49-b49b-ef2fc845f7d3/
+- ZZZ : Girl A - https://open3dlab.com/project/4df1bcab-7a31-441e-9618-a6e7919bc4f0/
+- ZZZ : Twiggy - https://open3dlab.com/project/4607ad44-d54a-4ec6-8572-b46417675ef5/
+- ZZZ : Orphie & Magus - https://open3dlab.com/project/24060921-ba1b-42e0-8eb5-65731bd816db/ 
+- Dragonzoid - https://open3dlab.com/project/4419b594-ad7f-4671-a754-f1b22d5ce96b/
+- Lego Kiryu Robot - https://open3dlab.com/project/8f93ecd2-b109-4661-a0c6-63669691082b/
+- Overwatch Lootboxes - https://open3dlab.com/project/1d9f763c-2210-46ea-9e59-71d5769144e4/
 
 ### Fab
 - https://www.fab.com/listings/a32325a4-64d1-4605-93d6-d9d76072fda5

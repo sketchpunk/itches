@@ -25,6 +25,9 @@
 ### City Gen
 - https://x.com/gnomeslair/status/1809611392028406149
 - https://zero.re/worldsmith/roadnet/
+- Cyberpunk Buildings : https://x.com/chirovisuals/status/2116261665033597073
+  - https://cyberpunkbuildings.chirostudio.xyz/
+  - https://github.com/achrefelouafi/CyberPunkProceduralBuildingsThreeJS
 
 ### Spline Meshes
 - https://x.com/_staggart_/status/1833494496178540558
@@ -185,6 +188,22 @@ The terrain itself here is on a fixed hexagonal grid. I’m editing the terrain 
 - https://web.archive.org/web/20111202022753/http://sebastien.hillaire.free.fr/index.php?option=com_content&view=article&id=57&Itemid=74
 - https://sebh.github.io/projects/
 
+### Pixel / Sprite Stacking
+
+- parametric asset : https://x.com/creativedash/status/2124452065212772583
+  - https://forge.ui8.ai/share/collection/fcol_c7d61bf3-0419-423d-97d1-9573935abf65
+
+- Agent Skill : https://github.com/danielwh2/sprite-stacking
+  - https://x.com/dwhitedesign/status/2124308492135592253
+
+- Village : https://x.com/loktar00/status/2124613526182596641
+  - https://github.com/loktar00/sprite-stack-engine
+
+- Tactics Game : https://x.com/loktar00/status/2124260323427226003
+
+- Gate Distanced Walking character : https://x.com/loktar00/status/2124286924835770662
+  - https://github.com/loktar00/sprite-stack-animation
+
 ### MISC
 - City : https://x.com/thespite/status/2025276497263481026
   - https://spite.github.io/genuary-2026/8/
@@ -223,3 +242,66 @@ The terrain itself here is on a fixed hexagonal grid. I’m editing the terrain 
 
 - Awesome Building Generator : https://x.com/chirovisuals/status/2074135400138830228?s=20
   - https://github.com/achrefelouafi/BuildingGeneratorThreeJS
+
+- Voxel City : https://x.com/jonkantner/status/2079894978915082369
+  - https://codepen.io/jkantner/pen/VYPBBjM
+
+- Voronoi fragmentation of a mesh, shatter, cracks : https://x.com/4rknova/status/2082247513961034108
+  - https://www.4rknova.com/blog/2026/07/27/voronoi-fracture
+
+- WFC Hex Map, Awesome : https://github.com/felixturner/hex-map-wfc
+- Hex Map : https://catlikecoding.com/unity/hex-map/5-4-0/
+
+- Interesting Example of Proc Animation : https://x.com/TheMilkLake/status/2082921806579503259
+  - https://x.com/TheMilkLake/status/1940507085655232962
+  - https://x.com/TheMilkLake/status/1998503810998706644
+  - https://pbs.twimg.com/media/G709hlGWAAA44tI?format=jpg&name=medium
+  - https://x.com/TheMilkLake/status/1940812362875129982
+  - https://x.com/TheMilkLake/status/1940811321534214528
+  - https://x.com/TheMilkLake/status/1847702599446741188
+  - https://x.com/TheMilkLake/status/1573664655196692482
+  - @blacksquirrel__ implementation of the neural controller described in the local motion phases paper, but with the phases described in the deep phase paper. it's similar to motion matching, except it uses a neural network to generate the next frame in the animation. so all the leaning/timing/inertia is learned from mocap data.
+
+
+- Using curves to procedurally generate a pirate ship: https://x.com/JanOrszulik/status/2094794538539712597
+
+- 3D Ant farm : https://x.com/winchxyz/status/2095135330844184906
+  - https://github.com/winchxyz/ant-farm
+
+- Procedural Gliffs and Rock Formations : https://x.com/maxliebscher/status/2094912057711706516
+  - https://github.com/maxliebscher/threejs-procedural-rocks-cliffs
+
+- Isometric Rooms : https://x.com/chirovisuals/status/2102004579994857648
+  - https://github.com/achrefelouafi/QuietHours
+
+- Quad to Cylinder, Cones and Disks : https://x.com/TheMirzaBeig/status/1828047194986848344
+  - https://x.com/TheMirzaBeig/status/1809905205624123880
+
+- Tiny Grades Wall gen : https://x.com/NullNul28881817/status/2101600860493275392
+  - https://github.com/anopara/country-slice
+
+- Procedural Building : https://x.com/chirovisuals/status/2104548658171834749
+  - https://proceduralbuildings.chirostudio.xyz/
+
+- Hex Map : https://catlikecoding.com/unity/hex-map/5-7/
+
+- Floor Plan Layout 2D & 3D : https://x.com/SammmAing/status/2115577189898895871
+  - https://sam1983aing.github.io/flat-to-3d/
+  - https://github.com/Sam1983Aing/flat-to-3d
+  - https://sam1983aing.github.io/lintel-live/
+
+- Moss : https://x.com/ajc_builds/status/2118544055034634596
+  - https://github.com/acher249/codevember-2026/tree/main/05-moss
+
+- Procedural Building with Shape Editor : https://x.com/chirovisuals/status/2124855664375636347
+  - https://building-configurator-threejs.pages.dev/
+  - https://github.com/achrefelouafi/building-configurator-threejs
+
+- Multiple Bionome : https://x.com/camperaigg/status/2130960969417494658
+  - https://github.com/crossps/world-turtle-3js
+
+- GTA6 Imposters : https://x.com/vladkrutenyuk/status/2127454082696991104
+  - https://texelatlas.wrong.systems/t/silhouette-strip-octahedral-impostors/
+
+- Desert ( Looks Great ), WebGPU : https://x.com/jgrebski/status/2128520261607493776
+  - https://github.com/directed-games/directed-desert

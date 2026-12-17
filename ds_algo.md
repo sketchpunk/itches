@@ -56,6 +56,9 @@
 ### Koeke Andreev Thurston Theorum,  triangulate a plane with circle packing
 - https://x.com/neozhaoliang/status/2009184961988096208
 
+### Half Edge
+- Undo/Redo : https://alexsyniakov.com/2024/11/27/how-to-implement-undo-redo-for-a-half-edge-data-structure/
+
 ### Misc
 - Slug Algorithm on WebGPU : https://x.com/konstipaulus/status/2034713944548335745
   - Recreating Font Rendering as Vector Text
@@ -66,3 +69,12 @@
   - https://x.com/techNmak/status/2041816083557126249
 
 - laplace's equation for a height field : https://x.com/FreyaHolmer/status/2055103647386624148
+
+- Master Data Structures & Algos: https://medium.com/lets-code-future/how-to-master-data-structures-and-algorithms-without-feeling-lost-44f85d42b366
+
+- SAH BVH : https://github.com/jbikker/tinybvh
+
+- Steering Behavior, Boids, Flocking, Swarming, and Crowds: https://x.com/AdamMyhre1/status/2083900815748616372
+  - https://www.youtube.com/watch?v=JfBZ7qUc954
+
+- Q-Hull : https://github.com/Carbonfreezer/qhull_rayon

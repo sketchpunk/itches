@@ -16,6 +16,9 @@
 - https://x.com/XorDev/status/1820886173839159381
 - https://x.com/XorDev/status/1821051533598785581
 
+- N8AO 2 https://x.com/N8Programs/status/2076103863577325878?s=20
+  - https://gist.github.com/N8python/1ec6be983c92f8f52b33c0db3635a319
+
 ### NPR Shaders
 - https://typhomnt.github.io/post/blender_npr/
 
@@ -55,6 +58,8 @@ round(dot(reflect(-lightDir, norm), viewDir) * x) / x;
 ### Cluster Lighting
 - https://x.com/shawn03261/status/1792924248790499430
 - https://uinosoft.github.io/t3d.js/examples/#renderer_clustered_lighting
+
+- Cluster Foxel-based lighting, https://x.com/RED_SIM/status/2079258998071558186
 
 ### PBR
 - https://www.youtube.com/watch?v=IjwL_pTAxWw
@@ -104,6 +109,8 @@ round(dot(reflect(-lightDir, norm), viewDir) * x) / x;
 ### PBR
 - https://gnikoloff.github.io/webgl-pbr-dojo/
   - https://github.com/gnikoloff/webgl-pbr-dojo
+
+- Stylized GGX Specular Lighting : https://alexandrelamure.github.io/graphics-posts/stylized-ggx-shading.html
 
 ### Screen Space SS
 - https://x.com/Ademola_4life/status/2003554430428545232
@@ -164,3 +171,17 @@ round(dot(reflect(-lightDir, norm), viewDir) * x) / x;
   - https://godotshaders.com/shader/iterative-parallax-mapping/
 
 - Depth, Shader, Reconstruction - https://www.cyanilux.com/tutorials/depth/#orthographic-scene-depth
+
+- https://alexandrelamure.github.io/graphics-posts/stylized-ggx-shading.html
+
+- Cel Shading in Zelda : https://x.com/VFXApprentice/status/2104522359436697701
+  - https://www.vfxapprentice.com/blog/cel-shading-video-games-zelda
+
+- Radiance Cascades : https://www.youtube.com/watch?v=3so7xdZHKxw
+
+- Wuthering Waves Style Hair Shadows : https://x.com/Weytant_V/status/2084943393738867029
+
+- Cheap Indirect Lighting in Realtime : https://blog.maximeheckel.com/posts/lighting-that-feels-just-right/
+
+- ZZZ Shader : https://x.com/Gladiustyrfing/status/2127204399026237865
+  - https://github.com/GladiusTyrfing/HJT_Shaders/releases/tag/1.0.0

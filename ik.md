@@ -3,6 +3,7 @@
 ### Great Info
 - GDC Doom, Amazing lots of IK * Animation syncing ideas : https://www.youtube.com/watch?v=3lO1q8mQrrg
 - "Cruse-rule gait" for procedural walking for 4 legs or more : https://www.youtube.com/watch?v=HjmIOKSp7v4&t=35s
+- Foot Locking & Toe to Leg Solver : https://theorangeduck.com/page/inverse-kinematics-foot-locking
 
 ### Godot
 - https://godotengine.org/article/inverse-kinematics-returns-to-godot-4-6/
@@ -104,6 +105,12 @@
 
 ### UI 
 - https://x.com/BurakKaraoglan4/status/1896909191903858903
+- FOOT RIG : https://x.com/leedoppo/status/2108889714724049033?s=20
+- EYE Rig : https://x.com/leedoppo/status/2109494271585755509?s=20
+- Head Rig : https://x.com/leedoppo/status/2113654118028034099
+- Luffy Rig : https://x.com/animprops/status/2114552618102169943
+- Posing Rig : https://x.com/theCGchannel/status/2115079847558980050
+  - https://x.com/brave_rabbit/status/2130301380829057418
 
 ### Cool IK Demos
 - https://x.com/armorattack/status/1820823686879785177
@@ -111,6 +118,14 @@
 - https://x.com/ChristophSchadl/status/1821063356301644047
 - https://x.com/cyanpuppets/status/1859080401790321027  // NICE SKELETON DESIGN
 - https://x.com/onirenaud/status/1986367172017594741 SDF Particles with BVH
+- LOCAL AI to gen animations : https://x.com/jichiep/status/2095157236658315288
+  - https://github.com/localai-org/motion-bricks.cpp 
+- Motion Matching Godot: https://x.com/naurk_dev/status/2116608406580527493
+- Cliff Climbing : https://x.com/Botan_cr/status/2116018985959670245
+
+- NVidia Motion Bricks WebGPU : https://x.com/repalash/status/2116478976013255020
+  - https://github.com/repalash/three-motionbricks
+  - https://repalash.com/three-motionbricks/
 
 ### CCD
 - https://github.com/mrdoob/three.js/blob/dev/examples/jsm/animation/CCDIKSolver.js
@@ -128,7 +143,7 @@
 ### FABRIK
 - Has hinge & ball constraints : https://github.com/upf-gti/IK-threejs
 - Adds pole vector : https://github.com/upf-gti/IK-threejs/pull/3/commits/92796560d8b851cf06704b40fdf4601ecad2e729
-
+- Stiffness : https://x.com/Frooxius/status/2098139945391050939
 
 ### Closed Chained IK - Parallel Kinematrics Solver ( Hexapod )
 - https://x.com/garrettkjohnson/status/1595253478707773441
@@ -292,6 +307,9 @@ The control is further shown to generalize across a variety of walking-related s
 
 - Mech arm Rig : https://www.youtube.com/watch?v=SCz1tmOVmFw
 
+### Demos
+
+
 ### MISC
 - Procdural Turn : https://www.linkedin.com/posts/muhammad-kashif-ali-250487154_techanimstudios-unrealengine5-gamedev-activity-7420100618427707392-N6pH?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCBdyUBKZI3Bi-E7poUb5-kzZgKKi5j0RA
 - Procdural Avoidance : https://www.linkedin.com/posts/muhammad-kashif-ali-250487154_techanimstudio-unrealengine-gamedev-activity-7395025821750673408-SISM?utm_source=share&utm_medium=member_desktop&rcm=ACoAABCBdyUBKZI3Bi-E7poUb5-kzZgKKi5j0RA
@@ -318,3 +336,5 @@ The control is further shown to generalize across a variety of walking-related s
   - https://x.com/kiaran_ritchie/status/2069455535129367032?s=20
 
 - Procedural Spider : https://github.com/majidmanzarpour/threejs-procedural-spider
+
+- Cloths : https://github.com/pulppixel/godot-bone-cloth

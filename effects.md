@@ -88,6 +88,9 @@
 - Nice Looking Shield : https://x.com/madebyhex/status/2041647366684520567
   - https://www.motion-gpu.dev/playground?demo=bloody-planet
 
+- Nice Shield : https://x.com/debabrata__giri/status/2073302036159066158
+  - https://github.com/Debabrata-Giri-2001/force-shield
+
 ### Whirlpool Effect
 - https://x.com/festivevector/status/1803832776887562628
 
@@ -343,6 +346,7 @@ https://x.com/TheMirzaBeig/status/2006881499681825026
 
 ### UV & Shader Tricks
 - Bulge, Pinch and Pan UV : https://x.com/Tuatara_Games/status/1854584610606530821
+  - https://x.com/Tuatara_Games/status/2108241008102101013
 - Polar UV : https://x.com/Tuatara_Games/status/1849511178373845268
 - Gradient Reflect : https://x.com/Tuatara_Games/status/1846974461976711269
 - Sphere UVs : https://x.com/Tuatara_Games/status/1668909502303698944
@@ -396,6 +400,9 @@ https://x.com/TheMirzaBeig/status/2006881499681825026
 
 - https://godotshaders.com/shader/steep-parallax-mapping-hard-parallax-shadows/
 - https://godotshaders.com/shader/parallax-mapping/
+
+### Demos
+- Tons of great toon effects, fire, water, lightening, smoke, blood splatter https://x.com/VFXApprentice/status/2081721951932789226?s=20
 
 ### Misc
 - Cool sparkle effect with only plus simples : https://x.com/gobinda_das_dev/status/2030833450190512341
@@ -453,3 +460,15 @@ https://x.com/TheMirzaBeig/status/2006881499681825026
 - Lightening Shocks Around Object : https://x.com/cmzw_/status/2052807230521745791?s=20
 
 - Large Glitter Flakes with Parallax : https://x.com/IlyasseL_/status/2053441356270383287?s=20
+
+- Parallax interior tunnel on a quad: https://www.shadertoy.com/view/Ncy3W1
+  - https://x.com/cmzw_/status/2082071045113299155
+  - https://x.com/emportent/status/2082105129310765073
+
+- Crack SDF Stamp : https://x.com/Sebas_Devv/status/2105141460379025849
+  - https://github.com/sebasvcx/ViewportStencil
+
+- Realistic Flame magic plus shield reflecting flame : https://x.com/Fastmax_/status/2119019814416949395
+  - https://lejrimostfa.github.io/force-field-vfx-threejs/
+
+- Snow System : https://github.com/achrefelouafi/SnowSystemThreeJS

@@ -16,6 +16,9 @@
 ### Apps
 - Screen Recorder : https://github.com/siddharthvaddem/openscreen
 - Node based Image editor : https://arcbrush.com/
+- ccapture.js : https://spite.github.io/ccapture.js/
+  - https://x.com/thespite/status/2081856365455118710
+- https://threemesh.com/ 
 
 ### AI
 - https://cloud.comfy.org/

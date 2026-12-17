@@ -50,3 +50,9 @@
   - https://codepen.io/sabosugi/full/XJjoprL
 
 - Sky & Atmosphere : https://blog.maximeheckel.com/posts/on-rendering-the-sky-sunsets-and-planets/
+
+- Night, stars, moon : https://dasprinzip.com/tinker/day25/
+  - https://github.com/prinzipiell/tsl/tree/main/scenic-backdrop
+
+- Great skybox with night nebula, terrain gen : https://x.com/kunchenguid/status/2097777508326518883
+  - https://github.com/kunchenguid/fly-with-me

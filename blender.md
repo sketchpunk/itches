@@ -18,6 +18,13 @@
 - Rig Creator : https://mebycentral.com/starters/stride-calibrator/
 - Align Edges : https://x.com/kushirosea/status/2017130761892352475
   - https://kushiro.gumroad.com/l/align_edges
+- Auto Remesh & Retopo : https://www.youtube.com/watch?v=9JtaRnEHL7Q
+  - https://addons.cgdive.com/sub-categories/retopology-remesh
+- Bone Guide : https://x.com/ymt3d/status/2099701726479831302
+- Blend Normals like SDFs : https://superhivemarket.com/products/easy-blend-normals
+  - https://x.com/nobishiro_pingu/status/2109595826758787089
+- Weight Transfer, good for clothing skinning : https://github.com/sentfromspacevr/robust-weight-transfer
+- Game Rig : https://github.com/SAM-tak/BlenderGameRig
 
 ### Tips
 - Smooth Weights : https://x.com/TheRoyalSkies/status/1933286379133231403
@@ -30,11 +37,13 @@
   - https://www.youtube.com/watch?v=Ms1vX1qi8Pg&feature=youtu.be
 
 - Eye Balls : https://x.com/HebertySales/status/2049320040424440006
+- Stylized Shading and effects : https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender
 
 ### How To
 - Model Teach & Tongue : https://x.com/MrZing07/status/1971926667196354635
 - Skirt : https://x.com/Sidness_Art/status/1970847063026839902
 - Braid : https://x.com/jaeysart/status/2026278780910854316
+
 
 ### Tutorial 3D Room Scene - From Scratch - Day/Nite Cycles in ThreeJS
 - https://github.com/andrewwoan/sooahkimsfolio

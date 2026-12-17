@@ -38,3 +38,5 @@
 
 ### Misc
 - Sigmoid : https://x.com/antoniolupetti/status/2041697536319041858?s=20
+
+- Spline, CubicC2, CubicG2, Hobby, K-Curves, S9 : https://github.com/aurimasg/splines

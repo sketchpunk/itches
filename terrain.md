@@ -78,6 +78,9 @@
 - https://x.com/Just_Game_Dev/status/1476644857259114496  xx
 - https://x.com/Just_Game_Dev/status/1512900624081371153  xx
 - https://x.com/Just_Game_Dev/status/1715434923346035176  !!
+- https://x.com/Just_Game_Dev/status/2061012608665243750  xx
+- https://x.com/Just_Game_Dev/status/2034724282853384675  xx
+- https://x.com/MarcCEgli/status/1962885885264900586?s=20
 
 ### Amazing Multi level Hex Terrain & Water - Wave Function Collapse
 - https://x.com/felixturner/status/2031010332391751908
@@ -118,3 +121,22 @@
 - Terrain Generator Editor : https://terrains.zyfod.dev/
   - https://github.com/ZyFou/ProceduralTerrains
   - https://x.com/zy_fou/status/2069757195047030835?s=20
+
+- Procedural Eroded Terrain : https://getbutterfly.com/procedural-eroded-terrain-in-three-js-theory-techniques-field-notes/
+
+- Diorama Land & Water
+  - https://x.com/PashaIGooD/status/2100346208971636975
+    - https://github.com/vibegameengine/web-starter-kit-webgpu-pipline
+  - https://x.com/techartist_/status/2099957174441271368
+    - https://github.com/iamtechartist/tideglass-cove
+
+
+-  Tokyo city : https://x.com/jeantimex/status/2106579541095481774
+  - https://github.com/jeantimex/tokyo
+
+- Collections : https://adamwebsite.com/codevember/
+  - Sand Dunes : https://x.com/ajc_builds/status/2122081851150118921
+    - https://adamwebsite.com/codevember/15-mirage/
+    - https://github.com/acher249/codevember-2026/tree/main/15-mirage
+
+- Biome Irregular Grid : https://x.com/_naam/status/2132239555507929321

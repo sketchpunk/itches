@@ -39,3 +39,8 @@
 
 - Prcedural Terrain Tool, clouds, water : https://threejsresources.com/tool/procedural-terrains
   - https://github.com/ZyFou/ProceduralTerrains
+
+- https://github.com/pg-laboratory/webgl-planet
+
+- Fluid Planets : https://x.com/techartist_/status/2075612891433357483
+  - https://codepen.io/VoXelo/full/yygKOVy
